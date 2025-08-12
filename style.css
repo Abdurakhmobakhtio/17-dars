@@ -1,0 +1,41 @@
+header{
+    background-color: rgba(40, 40, 41, 1);
+    align-items: center;
+    justify-content: space-around;
+    display: flex;
+}
+
+a{
+    color: #fff;
+    text-decoration: none;
+}
+
+nav{
+    width: 500px;
+    display: flex;
+    gap: 30px;
+    justify-content: end;
+}
+
+
+.qq{
+    font-size: 88px;
+    height: 186px;
+    width: 743px;
+    margin: auto;
+    margin-top: 186px;
+}
+
+.card{
+    width: 393px;
+    height: 396px;
+    gap: 30px;
+    margin-top: 50px;
+    margin: 40px;
+    text-align: center;
+}
+
+.box{
+    display: flex;
+    flex-wrap: wrap;
+}
